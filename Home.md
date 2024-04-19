@@ -141,5 +141,5 @@ The track server shall configure 
 
 # Testing
 
-[Testing](https://github.com/adrianblakey/slot-car-data-logger.wiki/CurrentTestDiag.jpeg)
+[Testing](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-data-logger/CurrentTestDiag.jpeg)
 
