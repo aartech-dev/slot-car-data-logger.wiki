@@ -139,4 +139,7 @@ The track server application shall not need to be connected to the internet, if 
 If track specifics are not located on the server it shall prompt for input of track details from its startup screen. The input data shall be persisted and not need ot be reentered.
 The track server shall configure 
 
+# Testing
+
+[Testing](https://github.com/adrianblakey/slot-car-data-logger.wiki/CurrentTestDiag.jpeg)
 
