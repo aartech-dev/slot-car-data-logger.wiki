@@ -8,7 +8,7 @@ The two power supply 0V can be connected to either of the logger red/brake termi
 
 The 12V power supply can be connected to either white terminal as they connected to each other inside the logger.
 
-[picture](./images/CurrentTestDiag.jpeg)
+![picture](./images/CurrentTestDiag.jpeg)
 
 
 
