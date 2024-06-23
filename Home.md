@@ -41,3 +41,4 @@ https://github.com/sbcshop/MicroSD-Breakout
    mpremote connect /dev/cu.usbmodem1101 fs cp main.py :.   
    mpremote connect /dev/cu.usbmodem1101 fs cp *.json :.   
    mpremote connect /dev/cu.usbmodem1101 fs cp profile.py :.  
+   mpremote connect /dev/cu.usbmodem1101 fs cp button.py :.   
