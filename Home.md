@@ -34,6 +34,9 @@ https://learn.sb-components.co.uk/MicroSD-Breakout
 https://github.com/sbcshop/MicroSD-Breakout
 
 # Populating the Board
+
+From terminal window:
+
    mpremote connect /dev/cu.usbmodem1101 fs cp --recursive lib* :   
    mpremote connect /dev/cu.usbmodem1101 fs cp boot.py :.   
    mpremote connect /dev/cu.usbmodem1101 fs cp config.py :.   
@@ -42,3 +45,6 @@ https://github.com/sbcshop/MicroSD-Breakout
    mpremote connect /dev/cu.usbmodem1101 fs cp *.json :.   
    mpremote connect /dev/cu.usbmodem1101 fs cp profile.py :.  
    mpremote connect /dev/cu.usbmodem1101 fs cp button.py :.   
+   mpremote connect /dev/cu.usbmodem1101 fs cp logging_state.py :.   
+   mpremote connect /dev/cu.usbmodem1101 fs cp log_file.py :.    
+   mpremote connect /dev/cu.usbmodem1101 fs cp device.py :.    
