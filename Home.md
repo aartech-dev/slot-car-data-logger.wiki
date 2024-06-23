@@ -48,3 +48,4 @@ From terminal window:
    mpremote connect /dev/cu.usbmodem1101 fs cp logging_state.py :.   
    mpremote connect /dev/cu.usbmodem1101 fs cp log_file.py :.    
    mpremote connect /dev/cu.usbmodem1101 fs cp device.py :.    
+   mpremote connect /dev/cu.usbmodem1101 fs cp webserver.py :.   
